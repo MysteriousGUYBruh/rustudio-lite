@@ -2,7 +2,10 @@
   <img src="assets/icons/rustudio-256.png" width="128" alt="rustudio icon">
 </p>
 
-<h1 align="center">rustudio</h1>
+> **This is Rustudio Lite, a modified fork and not an official rustudio release.**
+> Get the APK and its full source from the Releases page of this repository.
+> 
+<h1 align="center">rustudio lite</h1>
 
 <p align="center">
   <a href="https://web.rustudio.org"><img src="https://img.shields.io/badge/Web-web.rustudio.org-26bdfd?logo=webassembly&logoColor=white" alt="Open Rustudio Web"></a>
